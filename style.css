@@ -353,6 +353,9 @@ width: 100%;
 .hero{
   height: 100%;
 }
+.hero-text{
+  width: 100%;
+}
 .hero-inner{
   flex-direction: column;
 }
@@ -378,6 +381,7 @@ width: 100%;
 .card{
   text-align: left;
   height: 100%;
+  width: 100%;
 }
 .card p{
   height: 100%;
@@ -386,9 +390,9 @@ width: 100%;
 }
 @media (max-width:1200px){
   .footer-inner{
-    width: 100%;
+    width: 80%;
     height: 100%;
-    padding:40px;
+    padding:40px 0px;
     gap: 20px;
   }
   .up-container{
@@ -396,7 +400,8 @@ width: 100%;
     gap: 20px;
 
   }
-  .social-media{
+  .footer-links{
+    width: 100%;
   }
   .payments{
     display: flex;
